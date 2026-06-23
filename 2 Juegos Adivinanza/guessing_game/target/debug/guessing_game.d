@@ -1,0 +1,1 @@
+C:\Users\Edgar\ Gomez\Desktop\Rust\ Programming\ Language\2\ Juegos\ Adivinanza\guessing_game\target\debug\guessing_game.exe: C:\Users\Edgar\ Gomez\Desktop\Rust\ Programming\ Language\2\ Juegos\ Adivinanza\guessing_game\src\main.rs
